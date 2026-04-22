@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rohit Kumar Bal — Java Backend Developer</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+  <!-- CURSOR -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- CANVAS -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-initials">RKB</div>
+    <div class="loader-bar-wrap">
+      <div class="loader-bar"></div>
+    </div>
+    <div class="loader-text">Loading Portfolio</div>
+  </div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">Rohit Bal</a>
+    <ul class="nav-links">
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-avail"><span class="hero-avail-dot"></span>Available for Opportunities</div>
+        <h1 class="hero-name">Rohit Kumar Bal</h1>
+        <p class="hero-subtitle">Senior <span>Java Backend Developer</span> — 4.5 years building scalable microservices,
+          REST APIs & cloud-native systems.</p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn-primary">Get In Touch</a>
+          <a href="#experience" class="btn-secondary">View Work</a>
+        </div>
+      </div>
+      <div class="hero-card-wrap">
+        <div class="hero-orb"></div>
+        <div class="hero-ring"></div>
+        <div class="hero-card">
+          <div class="hero-card-avatar">RKB</div>
+          <div class="hero-card-name">Rohit Kumar Bal</div>
+          <div class="hero-card-role">JAVA BACKEND DEVELOPER</div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <div class="hero-stat-val">4.5</div>
+              <div class="hero-stat-lbl">Years Exp</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-val">90%+</div>
+              <div class="hero-stat-lbl">Test Cover</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-val">99.9%</div>
+              <div class="hero-stat-lbl">Automation</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track" id="marqueeTrack">
+      <div class="marquee-item"><span>🏢</span> Accenture</div>
+      <div class="marquee-item"><span>🏢</span> Infosys Limited</div>
+      <div class="marquee-item"><span>☕</span> Java Spring Boot</div>
+      <div class="marquee-item"><span>☁️</span> Microsoft Azure</div>
+      <div class="marquee-item"><span>🏦</span> Financial Domain</div>
+      <div class="marquee-item"><span>🏥</span> Healthcare Domain</div>
+      <div class="marquee-item"><span>🐳</span> Docker</div>
+      <div class="marquee-item"><span>📨</span> Apache Kafka</div>
+      <div class="marquee-item"><span>🔒</span> JWT / OAuth2</div>
+      <div class="marquee-item"><span>⚙️</span> Microservices</div>
+      <!-- Duplicate for seamless loop -->
+      <div class="marquee-item"><span>🏢</span> Accenture</div>
+      <div class="marquee-item"><span>🏢</span> Infosys Limited</div>
+      <div class="marquee-item"><span>☕</span> Java Spring Boot</div>
+      <div class="marquee-item"><span>☁️</span> Microsoft Azure</div>
+      <div class="marquee-item"><span>🏦</span> Financial Domain</div>
+      <div class="marquee-item"><span>🏥</span> Healthcare Domain</div>
+      <div class="marquee-item"><span>🐳</span> Docker</div>
+      <div class="marquee-item"><span>📨</span> Apache Kafka</div>
+      <div class="marquee-item"><span>🔒</span> JWT / OAuth2</div>
+      <div class="marquee-item"><span>⚙️</span> Microservices</div>
+    </div>
+  </div>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-label reveal">Skills & Technologies</div>
+    <h2 class="section-title reveal delay-1">Technical <span style="color:var(--pink)">Expertise</span></h2>
+    <div class="skills-grid">
+      <div class="skills-bars reveal-left">
+        <div class="skill-item">
+          <div class="skill-header"><span class="skill-name">Java (Core & Advanced)</span><span
+              class="skill-pct">95%</span></div>
+          <div class="skill-track">
+            <div class="skill-fill java" data-pct="95"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header"><span class="skill-name">Spring Boot / Microservices</span><span
+              class="skill-pct">92%</span></div>
+          <div class="skill-track">
+            <div class="skill-fill spring" data-pct="92"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header"><span class="skill-name">JPA / Hibernate / SQL</span><span
+              class="skill-pct">88%</span></div>
+          <div class="skill-track">
+            <div class="skill-fill db" data-pct="88"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header"><span class="skill-name">Docker / Azure</span><span class="skill-pct">80%</span>
+          </div>
+          <div class="skill-track">
+            <div class="skill-fill devops" data-pct="80"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header"><span class="skill-name">JUnit 5 / Mockito</span><span class="skill-pct">90%</span>
+          </div>
+          <div class="skill-track">
+            <div class="skill-fill test" data-pct="90"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header"><span class="skill-name">Kafka / REST APIs</span><span class="skill-pct">90%</span>
+          </div>
+          <div class="skill-track">
+            <div class="skill-fill cloud" data-pct="90"></div>
+          </div>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <div class="chips-title">Tech Stack</div>
+        <div class="chips-wrap">
+          <span class="chip">Java</span>
+          <span class="chip">Spring Boot</span>
+          <span class="chip">Microservices</span>
+          <span class="chip">JPA</span>
+          <span class="chip">Hibernate</span>
+          <span class="chip">JWT</span>
+          <span class="chip">OAuth2</span>
+          <span class="chip">JUnit 5</span>
+          <span class="chip">Mockito</span>
+          <span class="chip">Kafka</span>
+          <span class="chip">Docker</span>
+          <span class="chip">Azure</span>
+          <span class="chip">Azure Functions</span>
+          <span class="chip">MySQL</span>
+          <span class="chip">SQL</span>
+          <span class="chip">Git</span>
+          <span class="chip">Swagger</span>
+          <span class="chip">REST API</span>
+          <span class="chip">Spring Security</span>
+          <span class="chip">BCrypt</span>
+          <span class="chip">RBAC</span>
+          <span class="chip">Agile/Scrum</span>
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">Bootstrap</span>
+          <span class="chip">JavaScript</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="section-label reveal">Work History</div>
+    <h2 class="section-title reveal delay-1">Professional <span style="color:var(--cyan)">Experience</span></h2>
+    <div class="timeline">
+
+      <div class="exp-card reveal delay-1">
+        <div class="exp-meta">
+          <span class="exp-company">Accenture</span>
+          <span class="exp-date">Feb 2025 – Present</span>
+          <span class="exp-loc">📍 Mumbai, IN</span>
+        </div>
+        <div class="exp-title">Senior Software Developer | Java Spring Boot Developer</div>
+        <ul class="exp-list">
+          <li>Architected and delivered scalable RESTful microservices using Java & Spring Boot for the AFS COD
+            financial platform, handling loan origination, disbursement, and claims approval workflows.</li>
+          <li>Designed and optimized JPA/Hibernate entity mappings and criteria queries for large-scale relational data
+            processing, reducing query execution time and improving API response performance.</li>
+          <li>Attained 90%+ unit test coverage using JUnit 5 and Mockito; conducted systematic peer code reviews that
+            decreased post-release defect rates.</li>
+          <li>Modernized legacy monolithic modules into Spring Boot microservices and enforced JWT-based authentication
+            on REST endpoints, collaborating with cross-functional Agile/Scrum teams.</li>
+        </ul>
+        <div class="exp-badges">
+          <span class="badge badge-indigo">Spring Boot</span>
+          <span class="badge badge-pink">Microservices</span>
+          <span class="badge badge-cyan">JWT Auth</span>
+          <span class="badge badge-amber">Financial Domain</span>
+          <span class="badge badge-indigo">JPA/Hibernate</span>
+          <span class="badge badge-pink">90%+ Test Coverage</span>
+        </div>
+      </div>
+
+      <div class="exp-card reveal delay-2">
+        <div class="exp-meta">
+          <span class="exp-company">Infosys Limited</span>
+          <span class="exp-date">Sept 2021 – Jan 2025</span>
+          <span class="exp-loc">📍 Bhubaneswar, Odisha</span>
+        </div>
+        <div class="exp-title">Senior Systems Engineer | Java Developer</div>
+        <ul class="exp-list">
+          <li>Reduced ticket processing time by 99.9% (3 hours → 20 seconds) by engineering an Auditing Module in Java &
+            Spring Boot that fully automated end-to-end issue processing for a healthcare client.</li>
+          <li>Built a Customer Records Module with server-side data validation and duplicate-prevention logic, improving
+            data integrity and reducing erroneous records in production.</li>
+          <li>Developed and deployed cloud-native applications using Java, Spring Boot, and Azure Functions, enhancing
+            system reliability and enabling scalable, event-driven processing.</li>
+        </ul>
+        <div class="exp-badges">
+          <span class="badge badge-cyan">Azure Functions</span>
+          <span class="badge badge-amber">Healthcare Domain</span>
+          <span class="badge badge-indigo">99.9% Automation</span>
+          <span class="badge badge-pink">Cloud-Native</span>
+          <span class="badge badge-cyan">Event-Driven</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-label reveal">Portfolio</div>
+    <h2 class="section-title reveal delay-1">Featured <span style="color:var(--amber)">Projects</span></h2>
+    <div class="projects-grid">
+
+      <div class="proj-card reveal delay-1">
+        <span class="proj-emoji">🏋️</span>
+        <div class="proj-name">Fitness Tracker API</div>
+        <p class="proj-desc">Production-ready RESTful API for user registration, activity tracking, and AI-powered
+          fitness recommendations. Enterprise-grade security with JWT, Spring Security, BCrypt, and Role-Based Access
+          Control (RBAC).</p>
+        <div class="proj-tags">
+          <span class="proj-tag">Spring Boot</span>
+          <span class="proj-tag">MySQL</span>
+          <span class="proj-tag">JWT</span>
+          <span class="proj-tag">Spring Security</span>
+          <span class="proj-tag">Docker</span>
+          <span class="proj-tag">Render</span>
+          <span class="proj-tag">Neon DB</span>
+        </div>
+      </div>
+
+      <div class="proj-card reveal delay-2">
+        <span class="proj-emoji">🏦</span>
+        <div class="proj-name">AFS COD Platform</div>
+        <p class="proj-desc">Financial domain microservices platform at Accenture for loan origination, disbursement,
+          and claims approval workflows. High-throughput production environment with optimized JPA queries and 90%+ test
+          coverage.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">Java</span>
+          <span class="proj-tag">Spring Boot</span>
+          <span class="proj-tag">Microservices</span>
+          <span class="proj-tag">JPA/Hibernate</span>
+          <span class="proj-tag">JWT</span>
+          <span class="proj-tag">JUnit 5</span>
+        </div>
+      </div>
+
+      <div class="proj-card reveal delay-3">
+        <span class="proj-emoji">⚡</span>
+        <div class="proj-name">Healthcare Auditing Module</div>
+        <p class="proj-desc">Automated end-to-end issue processing system at Infosys that reduced ticket processing time
+          from 3 hours to just 20 seconds — a 99.9% improvement — for a major healthcare client using Java & Spring
+          Boot.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">Java</span>
+          <span class="proj-tag">Spring Boot</span>
+          <span class="proj-tag">Azure Functions</span>
+          <span class="proj-tag">Healthcare</span>
+          <span class="proj-tag">Process Automation</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="section-label reveal">Academics & Certifications</div>
+    <h2 class="section-title reveal delay-1">Education & <span style="color:var(--indigo-light)">Awards</span></h2>
+    <div class="edu-grid">
+      <div class="edu-card reveal-left delay-1">
+        <div class="edu-degree">B.Tech — Computer Science Engineering</div>
+        <div class="edu-inst">Ch. Devi Lal State Institute of Engineering and Technology, Sirsa, Haryana</div>
+        <div class="edu-year">2017 – 2021</div>
+        <div class="edu-gpa">CGPA: 7.43 / 10.0</div>
+      </div>
+      <div class="edu-card reveal-right delay-2">
+        <div class="edu-degree">🏆 Awards & Recognition</div>
+        <div style="display:flex;flex-direction:column;gap:10px;margin-top:12px;">
+          <div style="font-size:13px;color:var(--muted);line-height:1.6;">
+            <span style="color:var(--amber);font-weight:600;">Client & Onshore Appreciation</span> — Recognized for
+            prompt, high-quality contributions on critical projects at Accenture.
+          </div>
+          <div style="font-size:13px;color:var(--muted);line-height:1.6;">
+            <span style="color:var(--amber);font-weight:600;">Insta Award</span> — Earned at Infosys for exceptional
+            performance and high-quality delivery.
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="cert-grid" style="margin-top:32px;">
+      <div class="cert-card reveal delay-2">
+        <div class="cert-icon">☁️</div>
+        <div>
+          <div class="cert-name">Microsoft Certified: Azure Fundamentals</div>
+          <div class="cert-by">AZ-900 · Microsoft</div>
+        </div>
+      </div>
+      <div class="cert-card reveal delay-3">
+        <div class="cert-icon">☕</div>
+        <div>
+          <div class="cert-name">Java Spring Boot Developer</div>
+          <div class="cert-by">4.5 Years Professional Experience</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-label reveal">Get In Touch</div>
+    <h2 class="section-title reveal delay-1">Let's <span style="color:var(--pink)">Connect</span></h2>
+    <div class="contact-inner">
+      <div class="contact-cards reveal-left">
+        <div class="contact-card">
+          <div class="contact-icon ci-indigo">📧</div>
+          <div>
+            <div class="contact-lbl">Email</div>
+            <div class="contact-val">rohitbal838@gmail.com</div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon ci-pink">📱</div>
+          <div>
+            <div class="contact-lbl">Phone</div>
+            <div class="contact-val">+91-9350260154</div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon ci-pink">📱</div>
+          <div>
+            <div class="contact-lbl">LinkedIn</div>
+            <div class="contact-val">
+              <a href="https://linkedin.com/in/rohit-kumar-bal/" target="_blank" rel="noopener noreferrer" class="contact-link">
+                View Profile
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon ci-cyan">📍</div>
+          <div>
+            <div class="contact-lbl">Location</div>
+            <div class="contact-val">Mumbai, India</div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon ci-amber">💼</div>
+          <div>
+            <div class="contact-lbl">Availability</div>
+            <div class="contact-val" style="color:var(--cyan)">Open to Opportunities</div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-avatar-wrap reveal-right">
+        <div class="ripple-ring"></div>
+        <div class="ripple-ring"></div>
+        <div class="ripple-ring"></div>
+        <div class="contact-avatar">RKB</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Crafted with <span>♥</span> by Rohit Kumar Bal &nbsp;·&nbsp; Java Backend Developer &nbsp;·&nbsp; Mumbai, India
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
